@@ -36,5 +36,5 @@ This study makes me think of cell identity as a regulated state rather than a si
 
 ## Publication links
 
-Add the URL of your matching Medium article after publication. Keep this as a paper-review and educational-analysis entry rather than presenting it as original scientific research.
+https://biodecoded27.medium.com/turning-back-the-biological-clock-of-a-cell-a718158887df
 
